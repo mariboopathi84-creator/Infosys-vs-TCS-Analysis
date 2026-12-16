@@ -33,5 +33,3 @@ Microsoft Excel (formulas and charts)
 - Operating cash flow is close to net profit for both, so profits are backed by cash.
 - Growth has slowed for both companies in recent years (TCS 4.6% to 6.8% from FY2024 to FY2026).
 
-## Note
-This project is for learning purposes only. It is not investment advice.
