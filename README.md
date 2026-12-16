@@ -18,10 +18,10 @@ Microsoft Excel (formulas and charts)
 5. Created 4 charts: Sales, Net Profit, Net Profit Margin and ROE
 
 ## Charts
-![Sales](charts/01_sales_comparison.png)
-![Net Profit](charts/02_net_profit_comparison.png)
-![Net Profit Margin](charts/03_net_profit_margin.png)
-![ROE](charts/04_roe_comparison.png)
+![Sales](images/01_sales_comparison.png)
+![Net Profit](images/02_net_profit_comparison.png)
+![Net Profit Margin](images/03_net_profit_margin.png)
+![ROE](images/04_roe_comparison.png)
 
 ## Key Findings
 - TCS is the bigger company: FY2026 sales were Rs 2,67,021 Cr vs Rs 1,78,650 Cr for Infosys.
